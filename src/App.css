@@ -39,3 +39,10 @@
 .read-the-docs {
   color: #888;
 }
+
+.button-components-section,
+.alert-components-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
